@@ -1,0 +1,23 @@
+# Keil 编译输出与本机配置
+MDK-ARM/DebugConfig/
+MDK-ARM/F103_Minimal/
+MDK-ARM/RTE/
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx
+*.o
+*.d
+*.axf
+*.hex
+*.map
+*.lst
+*.crf
+*.dep
+
+# 通用
+Objects/
+Listings/
+*.bak
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
